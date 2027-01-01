@@ -1,5 +1,7 @@
 # Microduck challenges
 
+[2 m Sprint experiment log · baseline-v1](experiments/sprint-2m/baseline-v1/) — 5/5 finishes, 5.061 s on the local Arena evaluator.
+
 One folder per challenge open on the Microduck Arena. Each is a complete,
 working training environment: train it unchanged and the robot competes.
 
